@@ -1,4 +1,4 @@
-# Wireframe for the Crew Connect app focusing on the use case for Pacers and Crew Members:
+# Pacers and Crew Members - Wire Frame (draft)
 
 **Wireframe for Crew Connect App**
 
