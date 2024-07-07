@@ -1,4 +1,4 @@
-# **Wireframe for Crew Connect App (Ultra Runners)**
+# **Ultra Runners - Wireframe (draft))**
 
 ## 1. Home Screen
 Top Navigation Bar:
