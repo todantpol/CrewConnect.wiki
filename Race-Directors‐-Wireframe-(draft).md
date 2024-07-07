@@ -1,4 +1,4 @@
-# Race Directors -Wireframe for Crew Connect App 
+# Race Directors‐ Wireframe (draft) 
 
 ## 1. Home Screen
 Top Navigation Bar:
