@@ -1,4 +1,4 @@
-# **Ultra Runners - Wireframe (draft))**
+# **Ultra Runners - Wireframe (draft)**
 
 ## 1. Home Screen
 Top Navigation Bar:
